@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrapbook Digital - 6 Bulan Pacaran</title>
+<style>
+  :root{
+    --maroon:#7a1d2b;
+    --maroon-dark:#5e1420;
+    --cream:#f3e9c7;
+    --gold:#d4a62a;
+    --pink-bg1:#f7c9c0;
+    --pink-bg2:#d98a9b;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Georgia', 'Times New Roman', serif;
+    background:linear-gradient(135deg, var(--pink-bg1), var(--pink-bg2));
+    padding:40px 20px 60px;
+  }
+  header{
+    text-align:center;
+    margin-bottom:40px;
+  }
+  header h1{
+    font-size:2.4em;
+    color:#2a2a2a;
+    margin:0;
+    font-style:italic;
+    letter-spacing:1px;
+  }
+  header h2{
+    font-size:1.6em;
+    color:#fff;
+    margin:5px 0 0;
+    font-style:italic;
+    text-shadow:1px 1px 2px rgba(0,0,0,0.2);
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    max-width:1100px;
+    margin:0 auto;
+  }
+  @media(max-width:800px){
+    .grid{grid-template-columns:repeat(2,1fr);}
+  }
+  @media(max-width:480px){
+    .grid{grid-template-columns:1fr;}
+  }
+  .card{
+    border-radius:4px;
+    padding:18px;
+    min-height:260px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 6px 14px rgba(0,0,0,0.25);
+    position:relative;
+  }
+  .card.maroon{background:var(--maroon); color:var(--cream);}
+  .card.cream{background:var(--cream); color:var(--maroon-dark);}
+  .card img{
+    max-width:100%;
+    max-height:140px;
+    object-fit:cover;
+    border-radius:2px;
+    margin:8px 0;
+  }
+  .card h3{
+    font-style:italic;
+    font-size:1.3em;
+    margin:6px 0;
+  }
+  .card p{
+    font-size:0.85em;
+    line-height:1.5;
+    margin:4px 0;
+  }
+  .photo-frame{
+    width:90px;
+    height:90px;
+    background:#eee;
+    border:3px solid var(--cream);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.7em;
+    color:#888;
+    margin:6px auto;
+    overflow:hidden;
+  }
+  .photo-frame img{max-width:100%;max-height:100%;object-fit:cover;}
+  .heart-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:3px;
+    width:100%;
+  }
+  .heart-grid div{
+    background:var(--cream);
+    aspect-ratio:1/1;
+  }
+  .stars{
+    color:var(--gold);
+    font-size:1.1em;
+  }
+  footer{
+    text-align:center;
+    color:#fff;
+    margin-top:50px;
+    font-size:0.9em;
+    letter-spacing:1px;
+  }
+  .edit-hint{
+    font-size:0.65em;
+    opacity:0.6;
+    margin-top:6px;
+  }
+  .slideshow{
+    position:relative;
+    width:100%;
+    height:200px;
+    overflow:hidden;
+    border-radius:4px;
+  }
+  .slideshow img{
+    position:absolute;
+    top:0; left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:opacity 1.2s ease-in-out;
+  }
+  .slideshow img.active{
+    opacity:1;
+  }
+  .slideshow-caption{
+    margin-top:10px;
+    font-size:0.85em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Digital Scrapbook</h1>
+  <h2>6 Months Together</h2>
+</header>
+
+<div class="grid">
+
+  <!-- Card 1 -->
+  <div class="card maroon">
+    <h3>6 Months</h3>
+    <div class="photo-frame"><img src="images/photo1.jpg" alt="foto 1" onerror="this.style.display='none'; this.parentElement.innerHTML='Foto kamu disini'"></div>
+    <p>our anniversary</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card cream">
+    <p style="margin-top:0;">Happy 6 months.</p>
+    <p>Makasih udah ada terus di sampingku, through the good days and the messy ones. Let's keep going, se-santuy dan se-asik ini.</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card cream">
+    <span class="stars">★</span>
+    <p>HOPE</p>
+    <div class="photo-frame"><img src="images/photo2.jpg" onerror="this.style.display='none'; this.parentElement.innerHTML='foto'"></div>
+    <p>WE LAST</p>
+    <div class="photo-frame"><img src="images/photo3.jpg" onerror="this.style.display='none'; this.parentElement.innerHTML='foto'"></div>
+    <p>A LONG TIME</p>
+    <span class="stars">★</span>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="card maroon">
+    <p>To me,</p>
+    <div class="photo-frame"><img src="images/photo4.jpg" onerror="this.style.display='none'; this.parentElement.innerHTML='foto'"></div>
+    <h3 style="color:var(--gold)">you feel like home</h3>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="card cream">
+    <p>6 months in, and masih banyak cerita yang belum kita bikin. Excited buat yang selanjutnya.</p>
+    <p class="edit-hint">(ganti sesuai gaya bahasa kamu sendiri)</p>
+  </div>
+
+  <!-- Card 6: photo grid -->
+  <div class="card maroon" style="padding:10px;">
+    <h3 style="font-size:1em;">My favorite shots</h3>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;width:100%;">
+      <img src="images/g1.jpg" onerror="this.src='';this.style.background='#999'">
+      <img src="images/g2.jpg" onerror="this.src='';this.style.background='#999'">
+      <img src="images/g3.jpg" onerror="this.src='';this.style.background='#999'">
+      <img src="images/g4.jpg" onerror="this.src='';this.style.background='#999'">
+      <img src="images/g5.jpg" onerror="this.src='';this.style.background='#999'">
+      <img src="images/g6.jpg" onerror="this.src='';this.style.background='#999'">
+    </div>
+  </div>
+
+  <!-- Card 7 -->
+  <div class="card cream">
+    <div class="photo-frame" style="width:100%;height:110px;"><img src="images/photo5.jpg" onerror="this.style.display='none'; this.parentElement.innerHTML='foto'"></div>
+    <p>I love you. Semoga aku bisa terus jadi orang yang ada buat kamu, now and later.</p>
+  </div>
+
+  <!-- Card 8: heart grid -->
+  <div class="card maroon">
+    <p style="font-size:0.95em;">Since you came along, things just feel more complete</p>
+    <div class="heart-grid">
+      <div style="grid-column:2/4;"></div>
+      <div></div><div></div><div></div><div></div>
+      <div style="grid-column:2/4;"></div>
+    </div>
+    <p style="font-size:0.75em; margin-top:10px;">thanks for being a big part of my life</p>
+  </div>
+
+  <!-- Card 9 -->
+  <div class="card cream">
+    <p style="font-weight:bold;">Cheers to more</p>
+    <p>overpriced food & drinks</p>
+    <p>random road trips</p>
+    <p style="font-style:italic;">whenever we feel like it</p>
+  </div>
+
+  <!-- Card 10 -->
+  <div class="card cream">
+    <div class="photo-frame" style="width:100%;height:120px;"><img src="images/photo6.jpg" onerror="this.style.display='none'; this.parentElement.innerHTML='foto kalian berdua'"></div>
+    <p style="font-size:0.75em;">6 months with you</p>
+  </div>
+
+  <!-- Card 11 -->
+  <div class="card maroon">
+    <p>IF YOU NEED ME,</p>
+    <p>JUST SAY SO.</p>
+    <p>KALAU LAGI SENDIRIAN,</p>
+    <p>TELPON AJA.</p>
+    <h3 style="color:var(--gold)">I'M HERE.</h3>
+  </div>
+
+  <!-- Card 12b: Slideshow -->
+  <div class="card maroon">
+    <h3 style="font-size:1em; margin-bottom:0;">our memories</h3>
+    <div class="slideshow" id="slideshow">
+      <img src="images/slide1.jpg" class="active" onerror="this.style.display='none'">
+      <img src="images/slide2.jpg" onerror="this.style.display='none'">
+      <img src="images/slide3.jpg" onerror="this.style.display='none'">
+      <img src="images/slide4.jpg" onerror="this.style.display='none'">
+      <img src="images/slide5.jpg" onerror="this.style.display='none'">
+    </div>
+    <p class="slideshow-caption">6 months of little moments</p>
+  </div>
+
+  <!-- Card 12 -->
+  <div class="card maroon">
+    <div class="photo-frame" style="width:100px;height:130px; border-radius:50%;"><img src="images/photo7.jpg" onerror="this.style.display='none'; this.parentElement.innerHTML='fotomu'"></div>
+    <p style="margin-top:10px;">thanks for being my person</p>
+  </div>
+
+</div>
+
+<footer>
+  made to celebrate 6 months together
+</footer>
+
+<script>
+  // simple auto slideshow: fades between images every 3 seconds
+  (function(){
+    const container = document.getElementById('slideshow');
+    if(!container) return;
+    const slides = container.querySelectorAll('img');
+    let current = 0;
+    setInterval(function(){
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 3000);
+  })();
+</script>
+</body>
+</html>
